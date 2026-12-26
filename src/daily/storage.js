@@ -7,7 +7,7 @@ import { shiftDateStr } from './dateUtil.js';
 export const DAILY_LIMIT_MS = 15 * 60 * 1000; // 15분
 
 const PROGRESS_KEY = (date, variant) => `dsudoku:progress:${date}:${variant}`;
-const STATS_KEY = (variant) => `dsudoku:stats:${variant}`;
+export const STATS_KEY = (variant) => `dsudoku:stats:${variant}`;
 
 function readJSON(key) {
   try {
